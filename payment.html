@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment | TourMate</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Gabriola", serif;
+            background: linear-gradient(to bottom, #f9f4e8, #e8d9b5);
+            color: #3c2f2f;
+        }
+
+        nav {
+            background: linear-gradient(135deg, #5a4a35, #8b6f47);
+            padding: 18px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            border-bottom: 3px solid #d4b37f;
+        }
+
+        nav .logo {
+            font-size: 1.7rem;
+            font-weight: bold;
+            color: #f7e9c7;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            color: #f7e9c7;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #f4d082;
+            text-shadow: 0 0 6px rgba(244,208,130,0.8);
+        }
+
+        section {
+            max-width: 480px;
+            margin: 80px auto;
+            background: #fff9ec;
+            padding: 45px;
+            border-radius: 15px;
+            border: 2px solid #d4b37f;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2.3rem;
+            color: #5a4a35;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #d4b37f;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        form input {
+            padding: 14px;
+            border-radius: 8px;
+            border: 1px solid #c8a979;
+            background: #fff3db;
+            font-size: 1rem;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        form input:focus {
+            border-color: #ad8a56;
+            box-shadow: 0 0 8px rgba(212,179,127,0.6);
+        }
+
+        button {
+            padding: 14px;
+            font-size: 1.1rem;
+            background: linear-gradient(135deg, #8b6f47, #5a4a35);
+            color: #f7e9c7;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #a98b5c, #6f583c);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: linear-gradient(135deg, #5a4a35, #8b6f47);
+            color: #f7e9c7;
+            margin-top: 70px;
+            border-top: 3px solid #d4b37f;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">TourMate</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h2>Payment</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Card Number" required>
+        <input type="text" placeholder="Expiry Date (MM/YY)" required>
+        <input type="text" placeholder="CVV" required>
+        <button type="submit">Pay Now</button>
+    </form>
+</section>
+
+<footer>© 2025 Travel Explorer. All Rights Reserved.</footer>
+
+</body>
+</html>
